@@ -5,5 +5,6 @@ langchain-chroma
 langchain-text-splitters
 pypdf
 rank-bm25
+kiwipiepy
 sentence-transformers
 python-dotenv
