@@ -39,4 +39,4 @@ python main.py
 
 요청 예시: `COMP-001 예산 알려줘`, `COMP-001에 150만원 쓰면 얼마 남아?`, `COMP-001에 시장조사 업무 HIGH로 등록해줘`
 
-테스트 사례는 [EVALUATION.md](EVALUATION.md)를 참고하세요.
+테스트 사례는 [EVALUATION_V1.md](EVALUATION_V1.md)를 참고하세요.
