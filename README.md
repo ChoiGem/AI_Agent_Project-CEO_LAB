@@ -136,7 +136,7 @@ python run_v3.py
 
 | 문서 | 내용 |
 |---|---|
-| [EVALUATION_V3.md](EVALUATION_V3.md), [GUIDE_V3.md](GUIDE_V3.md) | V3 평가 사례와 과제 안내 |
+| [EVALUATION_V3.md](guides/EVALUATION_V3.md), [GUIDE_V3.md](guides/GUIDE_V3.md) | V3 평가 사례와 과제 안내 |
 | [documents/SOURCES.md](documents/SOURCES.md) | 실습 문서 구성과 출처 |
-| [EVALUATION_V2.md](EVALUATION_V2.md), [GUIDE_V2.md](GUIDE_V2.md) | V2 평가 사례와 과제 안내 |
-| [EVALUATION_V1.md](EVALUATION_V1.md), [GUIDE_V1.md](GUIDE_V1.md) | V1 평가 사례와 과제 안내 |
+| [EVALUATION_V2.md](guides/EVALUATION_V2.md), [GUIDE_V2.md](guides/GUIDE_V2.md) | V2 평가 사례와 과제 안내 |
+| [EVALUATION_V1.md](guides/EVALUATION_V1.md), [GUIDE_V1.md](guides/GUIDE_V1.md) | V1 평가 사례와 과제 안내 |
