@@ -78,8 +78,9 @@ def create_task(company_id: str, title: str, priority: str) -> dict:
     if priority not in ["LOW", "MEDIUM", "HIGH"]:
         return failure("INVALID_INPUT", "the priority is not a valid type.")
 
-    companies = load_data()["companies"]
-    tasks = load_data()["tasks"]
+    data = load_data()
+    companies = data["companies"]
+    tasks = data["tasks"]
 
     for company in companies:
         if company["id"] == company_id:
@@ -94,7 +95,7 @@ def create_task(company_id: str, title: str, priority: str) -> dict:
                 "priority": priority,
             })
 
-            save_data({"companies" : companies, "tasks" : tasks})
+            save_data(data)
 
             return success(new_task_id = task_id,
                            company_id = company_id,
